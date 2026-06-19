@@ -1,0 +1,30 @@
+  JinPwn tmux quick reference          prefix = Ctrl-a
+
+  File transfer (target pane must be at a shell prompt)
+    prefix U      upload a local file to the remote cwd
+    prefix D      download a remote file to your local cwd
+
+  Hackshell
+    prefix H      open a menu: CTF (tun0 self-host) or Online (github)
+                  arrow keys to choose, Enter to load
+
+  Notes / loot
+    prefix N      open <pane cwd>/notes/notes.md in a new window
+                  press again to save and close
+
+  Session logging (colored, ANSI preserved)
+    prefix R      start/stop logging every pane to ./tmux-logs/
+
+  Pane / misc
+    prefix S      screenshot current pane to ~/tmux-save-*.txt
+    prefix P      paste ~/.config/tmux/paste into the focused pane
+    prefix m      toggle mouse
+
+  Copy mode
+    prefix [      enter copy mode
+    Enter         copy selection to system clipboard (xclip)
+
+  Built-in help
+    prefix ?      this screen
+    prefix :      tmux command prompt
+    q             close this popup
